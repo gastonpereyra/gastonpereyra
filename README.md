@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock9: Río Grande (Tierra del Fuego, Antártida e Islas del Atlántico Sur) :earth_americas: | 0.9ºC :blue_heart: | Sunny Overcast :partly_sunny: | 22 km/h :wind_chime: North :arrow_up:</p>
+> <p align="center">:clock3: Gondolin (Beleriand) :earth_americas: | -1.48°C :purple_heart: | Rainy :umbrella: | 10.53 km/h :wind_chime: South-East :arrow_lower_right:</p>
 
 ---
 
