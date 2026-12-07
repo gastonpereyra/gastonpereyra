@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock1: Armenelos (Numenor) :earth_americas: | 10.48°C :green_heart: | Cloudy Down :cloud: | 6.94 km/h :wind_chime: Calm :ok:</p>
+> <p align="center">:clock9: Minas Tirith (Gondor) :earth_americas: | 22.46°C :yellow_heart: | Sunny Overcast :partly_sunny: | 0.89 km/h :wind_chime: Calm :ok:</p>
 
 ---
 
