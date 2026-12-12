@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock1: Rivendel (Eriador) :earth_americas: | -2.18°C :purple_heart: | Unstable :foggy: | 0.02 km/h :wind_chime: South :arrow_down:</p>
+> <p align="center">:clock11: Rivendel (Eriador) :earth_americas: | -7.19°C :purple_heart: | Rainy :umbrella: | 8.59 km/h :wind_chime: West :arrow_left:</p>
 
 ---
 
