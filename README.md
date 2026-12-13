@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock11: Rivendel (Eriador) :earth_americas: | -7.19°C :purple_heart: | Rainy :umbrella: | 8.59 km/h :wind_chime: West :arrow_left:</p>
+> <p align="center">:clock1: Armenelos (Numenor) :earth_americas: | 16.89°C :green_heart: | Unstable :foggy: | 22.7 km/h :wind_chime: North-East :arrow_upper_right:</p>
 
 ---
 
