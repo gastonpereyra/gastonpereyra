@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock8: Rivendel (Eriador) :earth_americas: | 13.47°C :green_heart: | Sunny Overcast :partly_sunny: | 5.4 km/h :wind_chime: North-West :arrow_upper_left:</p>
+> <p align="center">:clock9: Gondolin (Beleriand) :earth_americas: | 5.71°C :blue_heart: | Sunny Overcast :partly_sunny: | 6.33 km/h :wind_chime: Calm :ok:</p>
 
 ---
 
