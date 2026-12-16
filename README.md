@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock9: Gondolin (Beleriand) :earth_americas: | 5.71°C :blue_heart: | Sunny Overcast :partly_sunny: | 6.33 km/h :wind_chime: Calm :ok:</p>
+> <p align="center">:clock5: Armenelos (Numenor) :earth_americas: | 18.93°C :green_heart: | Rain Mix :umbrella: | 10.02 km/h :wind_chime: East :arrow_right:</p>
 
 ---
 
