@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock2: Gondolin (Beleriand) :earth_americas: | 14.15°C :green_heart: | Sunny Overcast :partly_sunny: | 2.44 km/h :wind_chime: North :arrow_up:</p>
+> <p align="center">:clock10: Minas Morgul (Mordor) :earth_americas: | 39.3°C :heart: | Cloudy Down :cloud: | 0.36 km/h :wind_chime: South-West :arrow_lower_left:</p>
 
 ---
 
