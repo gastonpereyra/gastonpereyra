@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock5: Minas Morgul (Mordor) :earth_americas: | 43.6°C :heart: | Cloudy :cloud: | 0.22 km/h :wind_chime: West :arrow_left:</p>
+> <p align="center">:clock2: Minas Tirith (Gondor) :earth_americas: | 13.85°C :green_heart: | Cloudy Down :cloud: | 3.56 km/h :wind_chime: North-West :arrow_upper_left:</p>
 
 ---
 
