@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock11: Gondolin (Beleriand) :earth_americas: | 10.21°C :green_heart: | Cloudy Down :cloud: | 15.12 km/h :wind_chime: South :arrow_down:</p>
+> <p align="center">:clock5: Minas Tirith (Gondor) :earth_americas: | 22.28°C :yellow_heart: | Foggy :foggy: | 3.7 km/h :wind_chime: East :arrow_right:</p>
 
 ---
 
