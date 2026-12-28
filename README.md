@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock5: Armenelos (Numenor) :earth_americas: | 15.34°C :green_heart: | undefined :cyclone: | 98.09 km/h :wind_chime: East :arrow_right:</p>
+> <p align="center">:clock6: Minas Morgul (Mordor) :earth_americas: | 33.67°C :heart: | Cloudy :cloud: | 0.95 km/h :wind_chime: West :arrow_left:</p>
 
 ---
 
