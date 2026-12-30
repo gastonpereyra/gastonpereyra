@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock1: Gondolin (Beleriand) :earth_americas: | 13.89°C :green_heart: | Variable Cloudiness :partly_sunny: | 17.43 km/h :wind_chime: East :arrow_right:</p>
+> <p align="center">:clock4: Gondolin (Beleriand) :earth_americas: | 6.69°C :blue_heart: | Sunny Overcast :partly_sunny: | 15.02 km/h :wind_chime: West :arrow_left:</p>
 
 ---
 
