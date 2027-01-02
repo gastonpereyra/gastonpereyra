@@ -10,7 +10,7 @@
     <img src="https://rgp-cards-service.vercel.app/api/user/gastonpereyra/languages?isCompact=true&hideTitle=true&width=500">
 </p>
 
-> <p align="center">:clock4: Rivendel (Eriador) :earth_americas: | -9.96°C :purple_heart: | Snow :snowman: | 7.53 km/h :wind_chime: West :arrow_left:</p>
+> <p align="center">:clock1: Minas Tirith (Gondor) :earth_americas: | 17.05°C :green_heart: | Foggy :foggy: | 2.61 km/h :wind_chime: South-East :arrow_lower_right:</p>
 
 ---
 
